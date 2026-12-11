@@ -39,11 +39,11 @@ Sidebar 是一个可以直接开在项目页面右侧的 AI 助手。
 
 ### 第一步：拿到安装包
 
-下载仓库里的：
+直接下载：
 
-```text
-sidebar-plugin-dsh-0.1.3.tgz
-```
+[下载 Sidebar 通用版安装包](https://github.com/yueqi7255-box/sidebar-assistant/releases/download/v0.1.3/sidebar-plugin-dsh-0.1.3.tgz)
+
+文件：`sidebar-plugin-dsh-0.1.3.tgz`
 
 ### 第二步：安装到运行环境
 
