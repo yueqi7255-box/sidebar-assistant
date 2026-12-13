@@ -65,9 +65,9 @@ Sidebar 做的事很简单：**在你每天使用的本地工作台右侧，直�
 
 ### 第二步：下载安装包
 
-[下载 Sidebar 个人版安装包](https://github.com/yueqi7255-box/sidebar-assistant/releases/download/v0.1.3/sidebar-plugin-dsh-0.1.3.tgz)
+[下载 Sidebar 个人版安装包](https://github.com/yueqi7255-box/sidebar-assistant/releases/download/v0.1.4/sidebar-plugin-dsh-0.1.4.tgz)
 
-文件：`sidebar-plugin-dsh-0.1.3.tgz`
+文件：`sidebar-plugin-dsh-0.1.4.tgz`
 
 ### 第三步：导入到本地 DSH
 
@@ -115,7 +115,7 @@ Sidebar 做的事很简单：**在你每天使用的本地工作台右侧，直�
 
 ```text
 Sidebar 个人版
-版本：0.1.3
+版本：0.1.4
 ```
 
 ## 说明
